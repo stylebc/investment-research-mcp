@@ -1,0 +1,6 @@
+yfinance>=0.2.40
+anthropic>=0.30.0
+pandas>=2.0.0
+numpy>=1.26.0
+requests>=2.31.0
+justetf-scraping[all] @ git+https://github.com/druzsan/justetf-scraping.git
